@@ -1,0 +1,21 @@
+Domain,IP,ASN,Operator,RIPE,IPFire,DB-IP,HTTPS,TLS,ms,Confidence
+www.ukrudt.net,86.52.57.170,['213320'],['NORLYS-DIGITAL Norlys Telco A/S'],['DK'],DK,DK,200,True,383.57,Relativt høj sikkerhed
+www.bt.dk,104.18.22.107,['13335'],"['CLOUDFLARENET - Cloudflare, Inc.']",[],US,CA,200,True,199.03,Modstridende observationer
+www.bt.dk,104.18.23.107,['13335'],"['CLOUDFLARENET - Cloudflare, Inc.']",[],US,CA,200,True,199.03,Modstridende observationer
+www.bt.dk,2606:4700::6812:166b,['13335'],"['CLOUDFLARENET - Cloudflare, Inc.']",['US'],US,CA,200,True,199.03,Modstridende observationer
+www.bt.dk,2606:4700::6812:176b,['13335'],"['CLOUDFLARENET - Cloudflare, Inc.']",['US'],US,CA,200,True,199.03,Modstridende observationer
+www.zealand.dk,34.88.230.205,['396982'],['GOOGLE-CLOUD-PLATFORM - Google LLC'],['FI'],FI,FI,200,True,259.08,Relativt høj sikkerhed
+www.dr.dk,23.199.75.120,['20940'],['AKAMAI-ASN1 Akamai International B.V.'],['DK'],US,DK,200,True,205.82,Modstridende observationer
+www.dr.dk,23.199.75.128,['20940'],['AKAMAI-ASN1 Akamai International B.V.'],['DK'],US,DK,200,True,205.82,Modstridende observationer
+www.dr.dk,23.199.75.130,['20940'],['AKAMAI-ASN1 Akamai International B.V.'],['DK'],US,DK,200,True,205.82,Modstridende observationer
+www.dr.dk,23.199.75.137,['20940'],['AKAMAI-ASN1 Akamai International B.V.'],['DK'],US,DK,200,True,205.82,Modstridende observationer
+www.dr.dk,23.199.75.138,['20940'],['AKAMAI-ASN1 Akamai International B.V.'],['DK'],US,DK,200,True,205.82,Modstridende observationer
+www.dr.dk,23.199.75.152,['20940'],['AKAMAI-ASN1 Akamai International B.V.'],['DK'],US,DK,200,True,205.82,Modstridende observationer
+www.dr.dk,23.199.75.153,['20940'],['AKAMAI-ASN1 Akamai International B.V.'],['DK'],US,DK,200,True,205.82,Modstridende observationer
+www.dr.dk,23.199.75.34,['20940'],['AKAMAI-ASN1 Akamai International B.V.'],['DK'],US,DK,200,True,205.82,Modstridende observationer
+www.dr.dk,23.199.75.42,['20940'],['AKAMAI-ASN1 Akamai International B.V.'],['DK'],US,DK,200,True,205.82,Modstridende observationer
+www.dr.dk,2a02:26f0:3b::213:ad8a,['20940'],['AKAMAI-ASN1 Akamai International B.V.'],['DK'],EU,DK,200,True,205.82,Modstridende observationer
+www.dr.dk,2a02:26f0:3b::213:ad99,['20940'],['AKAMAI-ASN1 Akamai International B.V.'],['DK'],EU,DK,200,True,205.82,Modstridende observationer
+www.dr.dk,2a02:26f0:3b::213:ada2,['20940'],['AKAMAI-ASN1 Akamai International B.V.'],['DK'],EU,DK,200,True,205.82,Modstridende observationer
+www.wikipedia.org,185.15.59.224,['14907'],['WIKIMEDIA - Wikimedia Foundation Inc.'],['US'],NL,NL,200,True,231.69,Modstridende observationer
+www.wikipedia.org,2a02:ec80:300:ed1a::1,['14907'],['WIKIMEDIA - Wikimedia Foundation Inc.'],['US'],NL,NL,200,True,231.69,Modstridende observationer
